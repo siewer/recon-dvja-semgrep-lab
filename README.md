@@ -1,6 +1,6 @@
 # Damn Vulnerable Java Application
 
-> Forked from: https://github.com/appsecco/dvja
+>ss Forked from: https://github.com/appsecco/dvja
 
 This intentional vulnerable web application is developed using Java and popular libraries for Java web application
 development such as Struts2, Spring, Hibernate etc. The web application in our context is primarily used 
